@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio - Neon UI</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;600;800;900&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome for icons (optional) -->
+  <script src="https://kit.fontawesome.com/your_kit_id.js" crossorigin="anonymous"></script>
+  <!-- If you don't have kit, you can remove icons or use inline SVGs -->
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">Portfolio.</div>
+
+      <nav id="main-nav" class="nav">
+        <ul>
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Project</a></li>
+           <li><a href="#activities" class="nav-link">Services</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button id="mobile-toggle" class="mobile-toggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero container">
+      <div class="hero-left">
+        <p class="muted">Hello, It's Me</p>
+        <h1 class="name">Harshada Ahire</h1>
+        <h2 class="role">And I'm a <span class="accent">Web Developer</span></h2>
+
+        <p class="lead">
+          I am a B.Tech IT student at Sanjivani College of Engineering, Kopargaon, passionate about web development . I aim to leverage my skills in HTML, CSS, JavaScript, React, and Node.js to create innovative, user-friendly digital solutions. 
+        </p>
+
+        <div class="social">
+          <a aria-label="facebook" href="#"><i class="fa fa-facebook-f"></i></a>
+          <a aria-label="instagram" href="#"><i class="fa fa-instagram"></i></a>
+          <a aria-label="twitter" href="#"><i class="fa fa-twitter"></i></a>
+          <a aria-label="tiktok" href="#"><i class="fa fa-music"></i></a>
+        </div>
+
+        <a class="btn neon" href="#about">More About Me</a>
+      </div>
+
+      <div class="hero-right">
+        <!-- Neon Circle -->
+        <div class="neon-ring">
+          <img src="images/profile.jpg" alt="Profile" class="profile-img" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section container about">
+      <div class="about-left">
+        <div class="neon-ring small">
+          <img src="images/profile.jpg" alt="Profile small" class="profile-img" />
+        </div>
+      </div>
+
+      <div class="about-right">
+        <h2>About <span class="accent">Me</span></h2>
+        <h3 class="muted-strong">Full Stack Developer!</h3>
+        <p>
+          I am a passionate Full Stack Web Developer specializing in building dynamic and scalable web applications using the MERN stack (MongoDB, Express.js, React.js, and Node.js), I focus on creating modern, responsive, and high-performance websites — handling everything from frontend to backend APIs and database integration.I  have a strong interest in learning the Japanese language, expanding both my technical and cultural knowledge to grow as a versatile professional.Beyond my core coursework, I actively engage in personal and team-based projects, exploring full-stack development, API integration, and performance optimization. I stay updated with emerging web technologies and enjoy experimenting with new design trends and frameworks to deliver clean, scalable code.My goal is to combine technical expertise, creative problem-solving, and cross-cultural learning to contribute to forward-thinking projects and build a dynamic career in the tech industry.
+        <a class="btn neon" href="#contact">Hire Me</a>
+      </div>
+    </section>
+
+    <!-- Skills -->
+  <section id="skills" class="container">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card"><i class="ri-html5-fill"></i>HTML</div>
+      <div class="skill-card"><i class="ri-css3-fill"></i>CSS</div>
+      <div class="skill-card"><i class="ri-javascript-fill"></i>JavaScript</div>
+      <div class="skill-card"><i class="ri-nodejs-fill"></i>Node.js</div>
+      <div class="skill-card"><i class="ri-reactjs-fill"></i>React.js</div>
+      <div class="skill-card"><i class="ri-database-2-fill"></i>MongoDB</div>
+    </div>
+  </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section container projects">
+      <h2 class="center">Latest<span class="accent">Project</span></h2>
+      <div class="project-grid">
+        <div class="project-card"><img src="images/project1.jpg" alt=""></div>
+        <div class="project-card"><img src="images/project2.jpg" alt=""></div>
+        <div class="project-card"><img src="images/project3.jpg" alt=""></div>
+      </div>
+    </section>
+
+     <!-- Activities -->
+  <section id="activities" class="container">
+    <h2>Activities</h2>
+    <div class="activities-grid">
+      <div class="activity-card">
+        <i class="ri-code-s-slash-line"></i>
+        <h3>DIPEX Project Competition 2024</h3>
+        <p> Participated in this national-level exhibition and competition showcasing innovative engineering projects.
+
+ </p>
+      </div>
+      <div class="activity-card">
+        <i class="ri-brush-4-fill"></i>
+        <h3>Hackathon 2023</h3>
+        <p>Designed and presented a web-based solution, gaining experience in real-world problem solving and technical demonstrations. Engaged in various hackathons and internal coding competitions to strengthen teamwork, critical thinking, and rapid development skills.</p>
+      </div>
+    </div>
+
+     </div>
+      <div class="activity-card">
+        <i class="ri-brush-4-fill"></i>
+        <h3>Workshops & Certifications</h3>
+        <p>Completed web development and JavaScript certifications, along with seminars on modern UI/UX trends and full-stack practices.
+
+</p>
+      </div>
+    </div>
+  </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section container contact">
+      <div class="contact-left">
+        <h2>Contact <span class="accent">Me</span></h2>
+        <p class="muted">Let's Work Together</p>
+        <p>
+         Experienced in creating responsive websites and eager to collaborate on projects, freelance work, and opportunities that support both technical growth and Japanese language learning.
+        </p>
+
+        <ul class="contact-info">
+          <li><i class="fa fa-envelope"></i> contact@gmail.com</li>
+          <li><i class="fa fa-phone"></i> 0123456780</li>
+        </ul>
+
+        <div class="social small">
+          <a aria-label="twitter" href="#"><i class="fa fa-twitter"></i></a>
+          <a aria-label="github" href="#"><i class="fa fa-github"></i></a>
+          <a aria-label="linkedin" href="#"><i class="fa fa-linkedin"></i></a>
+        </div>
+      </div>
+
+      <div class="contact-right">
+        <form id="contact-form" class="contact-form" onsubmit="return false;">
+          <input type="text" placeholder="Enter Your Name" required>
+          <input type="email" placeholder="Enter Your Email" required>
+          <input type="text" placeholder="Enter Your Subject" required>
+          <textarea rows="6" placeholder="Enter Your Message" required></textarea>
+
+          <button class="btn neon fullwidth" type="submit">Submit</button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Developed with love by Harshada Ahire © <span id="year"></span></p>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
